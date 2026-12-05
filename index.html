@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#171316">
+    <title>Prachi Verma | Professional Journey</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="presentation" id="presentation" aria-label="Prachi Verma professional journey presentation">
+      <header class="topbar">
+        <div class="identity">
+          <span class="identity-mark" aria-hidden="true">PV</span>
+          <div class="identity-copy">
+            <span class="identity-name">Prachi Verma</span>
+            <span class="identity-role">Professional Journey</span>
+          </div>
+        </div>
+        <div class="topbar-meta">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span id="slide-title">Welcome</span>
+        </div>
+      </header>
+
+      <section class="stage-wrap" aria-label="Presentation slide">
+        <div class="stage first-slide" id="stage">
+          <img class="slide-image enter--rise" id="slide-image" src="assets/slide-01-clean.png" alt="Slide 1: Welcome, Job Experience Presentation by Prachi Verma" draggable="false">
+          <div class="hero-copy hero-title" aria-hidden="true">
+            <span class="hero-title-text">A NEW CHAPTER BEGINS</span>
+          </div>
+          <div class="hero-copy hero-name" aria-hidden="true">
+            <span class="hero-name-text">Presented by: Prachi Verma</span>
+          </div>
+          <div class="curtain curtain-left" aria-hidden="true"></div>
+          <div class="curtain curtain-right" aria-hidden="true"></div>
+          <div class="motion-line" id="motion-line" aria-hidden="true"></div>
+          <div class="slide-icon-pop" id="slide-icon-pop" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="m12 2.7 2.1 6.7 6.7 2.1-6.7 2.1-2.1 6.7-2.1-6.7-6.7-2.1 6.7-2.1L12 2.7Z"/>
+              <path d="m19.4 15.7.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z"/>
+            </svg>
+          </div>
+          <div class="silver-dust" id="silver-dust" aria-hidden="true"></div>
+          <div class="rose-particles" id="rose-particles" aria-hidden="true"></div>
+          <div class="stage-shade" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <footer class="controlbar" aria-label="Presentation controls">
+        <div class="slide-readout" aria-live="polite">
+          <span class="slide-current" id="slide-current">01</span>
+          <span class="slide-divider">/</span>
+          <span class="slide-total">19</span>
+        </div>
+
+        <div class="transport">
+          <button class="icon-button" id="previous" type="button" aria-label="Previous slide" title="Previous slide">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="icon-button play-button" id="autoplay" type="button" aria-label="Start automatic presentation" title="Play presentation" aria-pressed="false">
+            <svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 11 7-11 7z"/></svg>
+            <svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+          </button>
+          <button class="icon-button" id="next" type="button" aria-label="Next slide" title="Next slide">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="seek-wrap">
+          <input id="slide-range" class="slide-range" type="range" min="1" max="19" value="1" aria-label="Go to slide">
+        </div>
+
+        <div class="end-controls">
+          <button class="icon-button" id="restart" type="button" aria-label="Restart from opening slide" title="Restart presentation">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.64 6.36M3 4v7h7"/></svg>
+          </button>
+          <button class="icon-button" id="fullscreen" type="button" aria-label="Enter fullscreen" title="Fullscreen">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3"/></svg>
+          </button>
+        </div>
+      </footer>
+      <p class="keyboard-hint">Use arrow keys to navigate <span aria-hidden="true">·</span> F for fullscreen</p>
+    </main>
+  </body>
+</html>
