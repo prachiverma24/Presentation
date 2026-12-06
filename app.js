@@ -43,7 +43,6 @@ const regionReveals = {
   4: { axis: "x", count: 4, interval: 100 },
   5: { axis: "x", count: 3, interval: 140 },
   7: { axis: "x", count: 3, interval: 120 },
-  9: { axis: "x", count: 4, interval: 100 },
   10: { axis: "x", count: 4, interval: 100 },
   11: { axis: "x", count: 2, interval: 650 },
   12: { axis: "y", count: 3, interval: 140 },
@@ -93,7 +92,9 @@ function updateSlide(index, direction = 1) {
     ? "assets/slide-01-clean.png"
     : activeSlide === 2
       ? "assets/slide-03-clean.png"
-      : `assets/slide-${padded(activeSlide + 1)}.png`;
+      : activeSlide === 8
+        ? "assets/slide-09-no-services.png"
+        : `assets/slide-${padded(activeSlide + 1)}.png`;
   image.alt = `Slide ${activeSlide + 1}: ${slide.title}. Original slide artwork.`;
   image.dataset.ready = "true";
   image.style.setProperty("--direction", direction < 0 ? "-1" : "1");
